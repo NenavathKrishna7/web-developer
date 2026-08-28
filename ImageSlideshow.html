@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Slideshow</title>
+
+    <style>
+        body {
+            text-align: center;
+            font-family: sans-serif;
+        }
+
+        .slideshow {
+            width: 500px;
+            height: 300px;
+            margin: 50px auto;
+            overflow: hidden;
+        }
+
+        .slides {
+            display: flex;
+            width: 1500px;
+            animation: slide 4s infinite;
+        }
+
+        .slides img {
+            width: 500px;
+            height: 300px;
+            object-fit: cover;
+        }
+
+        @keyframes slide {
+            0% {
+                transform: translateX(0);
+            }
+
+            33% {
+                transform: translateX(0);
+            }
+
+            38% {
+                transform: translateX(-500px);
+            }
+
+            66% {
+                transform: translateX(-500px);
+            }
+
+            71% {
+                transform: translateX(-1000px);
+            }
+
+            100% {
+                transform: translateX(-1000px);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>My Image Slideshow</h1>
+
+    <div class="slideshow">
+        <div class="slides">
+
+            <img src="image1.png" width="200px" alt="Image 1">
+            <img src="image2.png" width="200px" alt="Image 2">
+            <img src="image3.png" width="200px" alt="Image 3">
+
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Navigation</title>
+
+    <style>
+        * {
+            box-sizing:border-box;
+        }
+
+        body{
+            margin: 0;
+            font-family:sans-serif;
+        }
+
+        nav{
+            background-color:#333;
+            padding:15px;
+            display:flex;
+            justify-content:space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: white;
+            font-size: 24px;
+        }
+
+        .menu {
+            display:flex;
+            gap: 25px;
+        }
+
+        .menu a {
+            color: white;
+        }
+
+        .hamburger {
+            color: white;
+            font-size: 25px;
+            cursor: pointer;
+        }
+
+        @media (max-width: 600px) {
+
+            .hamburger {
+                display: block;
+            }
+
+            .menu {
+                flex-direction: column;
+                width: 100%;
+                text-align: center;
+            }
+
+            .menu.active {
+                display: flex;
+            }
+
+            nav {
+                flex-wrap: wrap;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">My Website</div>
+
+        <div class="hamburger" onclick="toggleMenu()">
+            
+        </div>
+
+        <div class="menu" id="menu">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </div>
+    </nav>
+
+    <script>
+        function toggleMenu() {
+            let menu = document.getElementById("menu");
+            menu.classList.toggle("active");
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Button Colour Change</title>
+
+    <style>
+        button {
+            color: blue;
+            font-size: 20px;
+            padding: 20px 25px;
+            background-color: lightblue;
+            border-radius: 10px;
+            
+        }
+    </style>
+</head>
+<body>
+
+    <button onclick="changeColor()">Click Me</button>
+
+    <script>
+        function changeColor() {
+            let button = document.querySelector("button");
+            button.style.backgroundColor = "red";
+        }
+    </script>
+
+</body>
+</html>

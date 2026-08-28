@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Greeting Message</title>
+</head>
+
+<body>
+    <button onclick="greetUser()">Click for Greeting</button>
+    <script>
+        
+        function greetUser() {
+            let currentHour = new Date().getHours();
+
+            if (currentHour < 12) {
+                alert("Good Morning!");
+            } 
+            else if (currentHour < 18) {
+                alert("Good Afternoon!");
+            } 
+            else {
+                alert("Good Evening!");
+            }
+        }
+    </script>
+
+</body>
+</html>
